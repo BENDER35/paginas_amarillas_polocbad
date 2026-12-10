@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/bin/Debug/net10.0/dotnet
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/bin/Debug/net10.0/dotnet.deps.json
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/bin/Debug/net10.0/dotnet.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/bin/Debug/net10.0/dotnet.dll
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/bin/Debug/net10.0/dotnet.pdb
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/dotnet.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/dotnet.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/dotnet.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/dotnet.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/dotnet.dll
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/refint/dotnet.dll
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/dotnet.pdb
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/dotnet.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_polocbad/dotnet/obj/Debug/net10.0/ref/dotnet.dll

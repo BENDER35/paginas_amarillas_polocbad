@@ -1,0 +1,10 @@
+{
+  "address": "",
+  "phone": "",
+  "email": "",
+  "schedule": "",
+  "references": [
+    {"name": "Juan Perez", "role": "Inspector Jefe", "phone": "+34 924 05 00 10"},
+    {"name": "Maria Garcia", "role": "Oficial de Contacto", "phone": "+34 924 05 00 12"}
+  ]
+}
