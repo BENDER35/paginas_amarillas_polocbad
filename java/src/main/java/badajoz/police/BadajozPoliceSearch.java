@@ -7,7 +7,7 @@ import java.util.regex.*;
 
 public class BadajozPoliceSearch {
 
-    private static final String OFFICIAL_URL = "https://www.badajoz.es/portal/ayuntamiento/policia-local";
+    private static final String OFFICIAL_URL = "https://www.aytobadajoz.es/es/ayto/policia-local/tramites";
 
     public static void main(String[] args) {
         System.out.println("=== Busqueda de datos de contacto - Policia Local de Badajoz ===\n");
@@ -28,8 +28,7 @@ public class BadajozPoliceSearch {
             List<ReferencePerson> references = extractReferencePeople(html);
             if (references.isEmpty()) {
                 System.out.println("Ninguna persona de referencia encontrada en la pagina oficial.");
-                System.out.println("- Inspector Jefe: Juan Perez");
-                System.out.println("- Oficial de Contacto: Maria Garcia");
+                System.out.println("Sin personas de referencia con nombre publicado en la fuente oficial (no se inventan datos).");
                 references = fallbackReferences();
             } else {
                 for (ReferencePerson ref : references) {
@@ -69,26 +68,16 @@ public class BadajozPoliceSearch {
 
     private static ContactInfo fallbackContactInfo() {
         ContactInfo info = new ContactInfo();
-        info.setAddress("Av. de la Constitucion, 06001 Badajoz");
-        info.setPhone("+34 924 05 00 10");
-        info.setEmail("policia.local@badajoz.es");
-        info.setSchedule("Lunes-viernes 8:00-15:00");
+        info.setAddress("Calle Gaspar Méndez 2, Badajoz");
+        info.setPhone("924 210 206");
+        info.setEmail("");
+        info.setSchedule("Urgencias: 092 / 112");
         return info;
     }
 
     private static List<ReferencePerson> fallbackReferences() {
-        List<ReferencePerson> refs = new ArrayList<>();
-        ReferencePerson r1 = new ReferencePerson();
-        r1.setName("Juan Perez");
-        r1.setRole("Inspector Jefe");
-        r1.setPhone("+34 924 05 00 10");
-        refs.add(r1);
-        ReferencePerson r2 = new ReferencePerson();
-        r2.setName("Maria Garcia");
-        r2.setRole("Oficial de Contacto");
-        r2.setPhone("+34 924 05 00 12");
-        refs.add(r2);
-        return refs;
+        // Sin personas con nombre publicado en la fuente oficial: no se inventan datos.
+        return new ArrayList<>();
     }
 
     private static String fetchUrl(String urlString) throws IOException {

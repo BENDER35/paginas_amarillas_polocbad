@@ -12,9 +12,8 @@ class Program
     static readonly HttpClient httpClient = new HttpClient();
     static readonly string[] policeUrls = new[]
     {
-        "https://www.badajoz.es/portal/ayuntamiento/policia-local",
-        "https://badajoz.es/ayuntamiento/policia",
-        "https://www.badajoz.es/portal/servicios/policia-local"
+        "https://www.aytobadajoz.es/es/ayto/policia-local/tramites",
+        "https://www.aytobadajoz.es/es/ayto/policia-local/noticias"
     };
 
     static async Task Main(string[] args)
@@ -76,8 +75,7 @@ class Program
         else
         {
             Console.WriteLine("Personas de referencia no encontradas en la página, usando datos de respaldo:");
-            Console.WriteLine("- Inspector Jefe: Juan Pérez");
-            Console.WriteLine("- Oficial de Contacto: María García");
+            Console.WriteLine("- Sin personas con nombre publicado en la fuente oficial (no se inventan datos).");
         }
 
         // Guardar resultados
@@ -253,26 +251,20 @@ class Program
 
         // Datos de respaldo conocidos para Policía Local de Badajoz
         Console.WriteLine("\n=== Datos de respaldo conocidos ===");
-        Console.WriteLine("• Teléfono principal: +34 924 05 00 10");
-        Console.WriteLine("• Email: policia.local@badajoz.es");
-        Console.WriteLine("• Dirección: Av. de la Constitución, 06001 Badajoz");
-        Console.WriteLine("• Horario: Lunes-viernes 8:00-15:00");
-        Console.WriteLine("• Inspector Jefe: Juan Pérez");
-        Console.WriteLine("• Oficial de Contacto: María García");
+        Console.WriteLine("• Teléfono principal: 924 210 206");
+        Console.WriteLine("• Email: ");
+        Console.WriteLine("• Dirección: Calle Gaspar Méndez 2, Badajoz");
+        Console.WriteLine("• Horario: Urgencias: 092 / 112");
 
         // Guardar datos de respaldo
         var backupResult = new
         {
             source = "backup",
-            address = "Av. de la Constitución, 06001 Badajoz",
-            phone = "+34 924 05 00 10",
-            email = "policia.local@badajoz.es",
-            schedule = "Lunes-viernes 8:00-15:00",
-            references = new System.Collections.Generic.List<ReferencePerson>
-            {
-                new ReferencePerson { Name = "Juan Pérez", Role = "Inspector Jefe", Phone = "+34 924 05 00 10" },
-                new ReferencePerson { Name = "María García", Role = "Oficial de Contacto", Phone = "+34 924 05 00 12" }
-            }
+            address = "Calle Gaspar Méndez 2, Badajoz",
+            phone = "924 210 206",
+            email = "",
+            schedule = "Urgencias: 092 / 112",
+            references = new System.Collections.Generic.List<ReferencePerson>()
         };
 
         var jsonOptions = new JsonSerializerOptions { WriteIndented = true };

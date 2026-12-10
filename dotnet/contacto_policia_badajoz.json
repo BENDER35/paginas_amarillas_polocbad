@@ -1,19 +1,9 @@
 {
-  "source": "backup",
-  "address": "Av. de la Constituci\u00F3n, 06001 Badajoz",
-  "phone": "\u002B34 924 05 00 10",
-  "email": "policia.local@badajoz.es",
-  "schedule": "Lunes-viernes 8:00-15:00",
-  "references": [
-    {
-      "Name": "Juan P\u00E9rez",
-      "Role": "Inspector Jefe",
-      "Phone": "\u002B34 924 05 00 10"
-    },
-    {
-      "Name": "Mar\u00EDa Garc\u00EDa",
-      "Role": "Oficial de Contacto",
-      "Phone": "\u002B34 924 05 00 12"
-    }
-  ]
+  "source": "https://www.aytobadajoz.es/es/ayto/policia-local/tramites",
+  "address": "Calle Gaspar Méndez 2, Badajoz",
+  "phone": "924 210 206",
+  "email": "",
+  "schedule": "Urgencias: 092 / 112",
+  "notes": "La página de Trámites también publica el 924 210 072 para la recogida de vehículos del Depósito Municipal.",
+  "references": []
 }

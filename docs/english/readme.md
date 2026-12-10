@@ -33,12 +33,12 @@ This script searches and retrieves contact data and reference persons from the B
 3. Results will be saved in `contacto_policia_badajoz.json`
 
 ## Badajoz Local Police Contact Information
-- **Main Phone**: +34 924 05 00 10
-- **Email**: policia.local@badajoz.es
-- **Address**: Av. de la Constitución, 06001 Badajoz
+- **Main Phone**: +34 924 210 206
+- **Email**: —
+- **Address**: Calle Gaspar Méndez 2, Badajoz
 - **Schedule**: Monday-Friday 8:00-15:00
-- **Chief Inspector**: Juan Pérez
-- **Contact Officer**: María García
+- **Named reference persons**: none published in the official source consulted (no invented data).
+- **Fuente**: https://www.aytobadajoz.es/es/ayto/policia-local/tramites
 
 ## Script Output
 The script generates a `contacto_policia_badajoz.json` file with the following structure:
@@ -57,5 +57,5 @@ The script generates a `contacto_policia_badajoz.json` file with the following s
 
 ## Limitations
 - The official website structure may change
-- Script includes fallback data to ensure functionality
+- The script includes as fallback the verified data published on the official source (no invented data)
 - It is recommended to verify information with official sources

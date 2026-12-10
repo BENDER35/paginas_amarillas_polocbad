@@ -33,12 +33,12 @@ Honek Badajoz Local Polizearen Kontaktuen Data eta Azken Orrialde Erabakiaren bi
 3. emaitzaak `contacto_policia_badajoz.json` batean gordetzeko
 
 ## Badajoz Local Polize Kontakto Data
-- **Telefono Lospertua**: +34 924 05 00 10
-- **Mail**: policia.local@badajoz.es
-- **Dirua**: Av. de la Constitucion, 06001 Badajoz
-- **Ordua**: Lunes-viernes 8:00-15:00
-- **Inspektore Begira**: Juan Perez
-- **Kontaktua Officer**: Maria Garcia
+- **Telefono Lospertua**: +34 924 210 206
+- **Mail**: —
+- **Dirua**: Calle Gaspar Méndez 2, Badajoz
+- **Ordua**: Urgencias: 092 / 112
+- **Izena duten erreferentziazko pertsonak**: iturri ofizialean ez dago argitaraturik (asmatutako daturik gabe).
+- **Fuente**: https://www.aytobadajoz.es/es/ayto/policia-local/tramites
 
 ## Script Emaitza
 Scripta `contacto_policia_badajoz.json` izeneko fitxategia sortzen du hau denez array:

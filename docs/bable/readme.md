@@ -33,12 +33,12 @@ Est'o script busca y recupera los datos de contactu y les persones de referencie
 3. Resultancia `contacto_policia_badajoz.json` n'arxivu
 
 ## Datos de Contacto de la Policía Local de Badajoz
-- **Teléfonu Lospertu**: +34 924 05 00 10
-- **E-mail**: policia.local@badajoz.es
-- **Direición**: Av. de la Constitución, 06001 Badajoz
-- **Horaḷḷu**: Lunes-viernes 8:00-15:00
-- **Inspectór Jefé**: Juan Pérez
-- **Officer de Contacto**: María García
+- **Teléfonu Lospertu**: +34 924 210 206
+- **E-mail**: —
+- **Direición**: Calle Gaspar Méndez 2, Badajoz
+- **Horaḷḷu**: Urgencias: 092 / 112
+- **Persones de referencia con nome**: nenguna publicada na fonte oficial consultada (ensin datos inventaos).
+- **Fuente**: https://www.aytobadajoz.es/es/ayto/policia-local/tramites
 
 ## Resultancia del Script
 El script xenera un arquivu `contacto_policia_badajoz.json` con estiructura:
